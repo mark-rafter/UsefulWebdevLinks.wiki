@@ -1,3 +1,26 @@
+# Extensions
+[aaron-bond.better-comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
+
+[coenraads.bracket-pair-colorizer-2](https://marketplace.visualstudio.com/items?itemName=coenraads.bracket-pair-colorizer-2)
+
+[ms-dotnettools.csharp](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
+
+[jchannon.csharpextensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions)
+
+[mhutchie.git-graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
+
+[quicktype.quicktype](https://marketplace.visualstudio.com/items?itemName=quicktype.quicktype)
+
+[sibiraj-s.vscode-scss-formatter](https://marketplace.visualstudio.com/items?itemName=sibiraj-s.vscode-scss-formatter)
+
+[ms-vscode.vscode-typescript-tslint-plugin](https://marketplace.visualstudio.com/items?itemName=ms-vscode.vscode-typescript-tslint-plugin)
+
+[kisstkondoros.typelens](https://marketplace.visualstudio.com/items?itemName=kisstkondoros.typelens)
+
+[visualstudioexptteam.vscodeintellicode](https://marketplace.visualstudio.com/items?itemName=visualstudioexptteam.vscodeintellicode)
+
+[vscode-icons-team.vscode-icons](https://marketplace.visualstudio.com/items?itemName=vscode-icons-team.vscode-icons)
+
 # settings.json
 ```yaml
 {
