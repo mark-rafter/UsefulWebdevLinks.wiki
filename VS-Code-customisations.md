@@ -40,12 +40,22 @@
                 {
                     "scope": [
                         "entity.name.type.interface.cs",
-                        "storage.type.interface.cs"
+                        "storage.type.interface.cs",
                     ],
                     "settings": {
                         "foreground": "#b8d7a3"
                     }
                 },
+                {
+                    "scope": [
+                        "entity.name.type.type-parameter.cs",
+                        "storage.type.type-parameter.cs",
+                    ],
+                    "settings": {
+                        "foreground": "#f0c982"
+                    }
+                },
+                ,
                 {
                     "scope": [
                         "entity.name.type.namespace.cs",
@@ -73,7 +83,7 @@
 }
 ```
 
-# Add C# interface syntax highlighting
+# Add C# interface and generic type syntax highlighting
 
 ### Edit "C:\Program Files\Microsoft VS Code\resources\app\extensions\csharp\syntaxes\csharp.tmLanguage.json"
 
@@ -81,4 +91,7 @@ Find:
 `{"name":"storage.type.cs","match":"@?[_[:alpha:]][_[:alnum:]]*"}`
 
 Replace:
-`{"name":"storage.type.interface.cs","match":"@?[I][[:upper:]][_[:alpha:]][_[:alnum:]]*"},{"name":"storage.type.cs","match":"@?[_[:alpha:]][_[:alnum:]]*"}`
+```
+{"name":"storage.type.interface.cs","match":"@?[I][[:upper:]][_[:alpha:]][_[:alnum:]]*"},
+{"name":"storage.type.type-parameter.cs","match":"@?[T][[:upper:]][_[:alpha:]][_[:alnum:]]*"},{"name":"storage.type.cs","match":"@?[_[:alpha:]][_[:alnum:]]*"}
+```
