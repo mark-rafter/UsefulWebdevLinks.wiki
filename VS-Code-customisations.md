@@ -38,24 +38,38 @@
         "[Default Dark+]": {
             "textMateRules": [
                 {
-                    "scope": "entity.name.type.interface.cs",
+                    "scope": [
+                        "entity.name.type.interface.cs",
+                        "storage.type.interface.cs"
+                    ],
                     "settings": {
                         "foreground": "#b8d7a3"
                     }
                 },
                 {
-                    "scope": "storage.type.interface.cs",
+                    "scope": [
+                        "entity.name.type.namespace.cs",
+                        "entity.name.variable.field.cs",
+                        "variable.other.object.property.cs"
+                    ],
                     "settings": {
-                        "foreground": "#b8d7a3"
+                        "foreground": "#dbdbdb"
                     }
-                }
+                },
+                {
+                    "scope": "comment",
+                    "settings": {
+                        "fontStyle": "italic"
+                    },
+                },
             ]
         }
     },
     "workbench.iconTheme": "vscode-icons",
     "editor.suggestSelection": "first",
     "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
-    "editor.accessibilityPageSize": 5
+    "editor.accessibilityPageSize": 5,
+    "vsicons.dontShowNewVersionMessage": true
 }
 ```
 
