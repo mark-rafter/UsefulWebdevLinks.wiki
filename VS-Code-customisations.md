@@ -1,10 +1,6 @@
 # Extensions
 [aaron-bond.better-comments](https://marketplace.visualstudio.com/items?itemName=aaron-bond.better-comments)
 
-[coenraads.bracket-pair-colorizer-2](https://marketplace.visualstudio.com/items?itemName=coenraads.bracket-pair-colorizer-2)
-
-[ms-dotnettools.csharp](https://marketplace.visualstudio.com/items?itemName=ms-dotnettools.csharp)
-
 [jchannon.csharpextensions](https://marketplace.visualstudio.com/items?itemName=jchannon.csharpextensions)
 
 [mhutchie.git-graph](https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph)
